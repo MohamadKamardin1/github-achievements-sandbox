@@ -14,3 +14,5 @@ Temporary public sandbox for GitHub achievement testing
 - achievement check 06
 
 - achievement check 07
+
+- achievement check 08
